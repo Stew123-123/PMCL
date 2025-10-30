@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PUBG Mobile Labuan Championship</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #0a0a0a;
+      color: #ffffff;
+      margin: 0;
+      padding: 0;
+      text-align: center;  /* center all inline text by default */
+    }
+    header {
+      background-color: #1c1c1c;
+      text-align: center;
+      padding: 20px;
+    }
+    header img {
+      max-width: 200px;
+      display: block;
+      margin: 0 auto;
+    }
+    h1 {
+      color: #fbbf24;
+      margin-bottom: 10px;
+    }
+    .tagline {
+      font-style: arimo;
+      color: #ccc;
+    }
+    section {
+      padding: 25px;
+      text-align: center;  /* center text in each section */
+    }
+    .section-title {
+      color: #fbbf24;
+      border-bottom: 1px solid #555;
+      margin-bottom: 10px;
+    }
+    section ul, section ol {
+      display: inline-block;  /* allows centering the list block */
+      text-align: left;       /* but keep list items left-aligned inside */
+    }
+    .video img,
+    .video video {
+      display: block;
+      margin: 0 auto;
+      width: 80%;
+      max-width: 500px;
+      height: auto;
+    }
+    section img {  /* for QR code image */
+      display: block;
+      margin: 10px auto;
+      max-width: 200px;
+      height: auto;
+    }
+    #scrollBtn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 99;
+      font-size: 20px;
+      border: none;
+      outline: none;
+      background-color: #fbbf24;
+      color: black;
+      cursor: pointer;
+      padding: 12px 16px;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+    #scrollBtn:hover {
+      background-color: #ffcc33;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="PMCL.jpeg" alt="PUBG Logo">
+  <h1>PUBG Mobile Labuan Championship</h1>
+  <div class="tagline">‘Flare up’</div>
+</header>
+
+<section>
+  <div class="section-title">📄 Tournament Details</div>
+  <ul>
+    <li><strong>Series:</strong> PMLC Season 1</li>
+    <li><strong>Sponsors:</strong> iPhone, Huawei, Majlis Perbandaran Labuan</li>
+    <li><strong>Official Device:</strong> None</li>
+    <li><strong>Game Version:</strong> Mobile</li>
+    <li><strong>Game Mode:</strong> Squads TPP</li>
+    <li><strong>Type:</strong> Offline</li>
+    <li><strong>Location:</strong> W.P Labuan</li>
+    <li><strong>Venue:</strong> Ujana Kewangan</li>
+    <li><strong>Prize Pool:</strong> RM5000</li>
+    <li><strong>Date:</strong> July 2–4, 2024</li>
+    <li><strong>Fee:</strong> RM50</li>
+    <li><strong>Organizers:</strong> SMK Labuan, Belia Sukan Labuan</li>
+  </ul>
+</section>
+
+<section>
+  <div class="section-title">📋 Rules</div>
+  <ol>
+    <li>All teams must have 4 players using mobile devices only — no emulators or hacks allowed.</li>
+    <li>Players must follow fair play, join on time, and respect other participants and organizers.</li>
+    <li>Any cheating, teaming, or offensive behavior will result in immediate disqualification.</li>
+  </ol>
+</section>
+
+<section>
+  <div class="section-title">📝 Register</div>
+  <p>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSd-NnQXiMyMIOaUgCt8Ncis8RZv3xMYOzPdX80uU9WaV1IYzA/viewform?usp=dialog" target="_blank">
+      Click here to register
+    </a>
+  </p>
+</section>
+
+<section>
+  <div class="section-title">💰 Payment</div>
+  <p>Bank ID: <strong>123-2505-0044(Maybank)</strong></p>
+  <img src="qr payment.jpeg" alt="QR code for payment">
+</section>
+
+<section class="video">
+  <div class="section-title">🎥 Video</div>
+  <video controls src="video.mp4"></video>
+</section>
+
+<button onclick="topFunction()" id="scrollBtn" title="Go to top">⬆</button>
+
+<script>
+  function topFunction() {
+    window.scrollTo({top: 0, behavior: 'smooth'});
+  }
+</script>
+
+</body>
+</html>
+
